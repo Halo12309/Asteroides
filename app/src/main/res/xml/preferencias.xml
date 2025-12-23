@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <CheckBoxPreference
+        android:key="pref_teclado"
+        android:title="Control por teclado"
+        android:defaultValue="true" />
+
+    <CheckBoxPreference
+        android:key="pref_tactil"
+        android:title="Control por pantalla táctil"
+        android:defaultValue="true" />
+
+    <CheckBoxPreference
+        android:key="pref_sensores"
+        android:title="Control por sensores"
+        android:defaultValue="false" />
+
+</PreferenceScreen>

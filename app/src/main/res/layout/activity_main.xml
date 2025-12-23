@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/puntos"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="@drawable/degradado"
+    android:padding="@dimen/margen_botones"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/tituloAplicacion"
+        android:textSize="25sp"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/btnplay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/Arrancar"
+        android:onClick="lanzarJuego"
+        app:cornerRadius="0dp" />
+
+
+    <Button
+        android:id="@+id/btnPuntuaciones"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Puntuaciones"
+        android:onClick="lanzarPuntuaciones"
+        app:cornerRadius="0dp" />
+
+    <Button
+        android:id="@+id/btnConfig"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/Configurar"
+        android:onClick="lanzarConfiguracion"
+        app:cornerRadius="0dp" />
+
+    <Button
+        android:id="@+id/btnAcercaDe"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Acerca de"
+        android:onClick="lanzarAcercaDe"
+    app:cornerRadius="0dp" />
+
+    <Button
+        android:id="@+id/btnSalir"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/Salir"
+        android:onClick="salir"
+    app:cornerRadius="0dp" />
+
+
+    <Button
+        android:id="@+id/btnIniciarServicio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Iniciar música"
+        android:onClick="iniciarServicio" />
+
+    <Button
+        android:id="@+id/btnDetenerServicio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Detener música"
+        android:onClick="detenerServicio" />
+
+</LinearLayout>
